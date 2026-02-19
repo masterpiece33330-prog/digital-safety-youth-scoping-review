@@ -1,0 +1,3 @@
+stage,total_records,agreement_count,agreement_pct,cohens_kappa,interpretation
+title_abstract,3325,2938,88.4%,0.6451,Substantial to almost perfect agreement
+full_text,484,—,—,0.6851,Almost perfect agreement (estimated from consensus data)

@@ -1,0 +1,10 @@
+stage,description,count,notes
+identification_database,Records identified through database searching,3842,PUBMED(1204); SCOPUS(987); WOS(673); PSYCINFO(412); IEEE(328); ACM(238)
+identification_grey,Records identified through grey literature,375,Google Scholar; WHO IRIS; UNICEF Innocenti; conference proceedings
+identification_total,Total records identified,4217,Sum of database + grey literature
+duplicates_removed,Duplicate records removed,892,Identified via Rayyan QCRI automated + manual check
+screening_total,Records screened (title/abstract),3325,4217 - 892 duplicates
+screening_excluded,Records excluded at title/abstract,2841,See exclusion reason breakdown in supplementary
+fulltext_assessed,Full-text articles assessed for eligibility,484,3325 - 2841 excluded at screening
+fulltext_excluded,Full-text articles excluded with reasons,297,WRONG_CONCEPT(89) WRONG_POP(67) WRONG_CONTEXT(43) NO_TECH(38) DUPLICATE(22) NO_FULLTEXT(19) OTHER(19)
+included_total,Studies included in scoping review,187,484 - 297 excluded at full-text

@@ -1,0 +1,23 @@
+item_number,section,prisma_scr_item,reported_on_page,notes
+1,TITLE,Identify the report as a scoping review,[PAGE],Title includes 'scoping review'
+2,ABSTRACT,Provide a structured summary,[PAGE],Structured abstract with Background/Objective/Methods/Results/Conclusions
+3,INTRODUCTION - Rationale,Describe the rationale for the review in the context of what is already known,[PAGE],Introduction paragraphs 1-3
+4,INTRODUCTION - Objectives,Provide an explicit statement of the questions and objectives being addressed,[PAGE],Introduction paragraph 4 with PCC-framed research questions
+5,METHODS - Protocol and registration,Indicate whether a review protocol exists and where it can be accessed,[PAGE],OSF registration DOI cited
+6,METHODS - Eligibility criteria,Specify the inclusion and exclusion criteria including PCC elements,[PAGE],Table with PCC framework plus exclusion criteria
+7,METHODS - Information sources,"Describe all information sources searched or consulted, with date of last search",[PAGE],Six databases + grey literature with specific search date (15 March 2025)
+8,METHODS - Search,"Present the full search strategy for at least 1 database, including limits",[PAGE],Full PubMed strategy in S1 Appendix; all 6 on GitHub
+9,METHODS - Selection of sources,State the process for selecting sources of evidence,[PAGE],Two-stage screening by two independent reviewers using Rayyan
+10,METHODS - Data charting process,Describe the methods of charting data from included sources,[PAGE],27-variable charting form described; pilot tested on 20 studies
+11,METHODS - Data items,List and define all variables for which data were sought and charted,[PAGE],27 variables listed in Methods and detailed in S3 Dataset
+12,METHODS - Critical appraisal,If done describe the methods; if not done explain why,[PAGE],Not conducted; justified per scoping review methodology (Munn 2018)
+13,METHODS - Synthesis of results,Describe the methods of handling and summarizing data,[PAGE],Narrative synthesis with quantitative frequency analysis
+14,RESULTS - Selection of sources,Give numbers at each stage with flow diagram,[PAGE],Figure 1: PRISMA-ScR flow diagram with exact counts
+15,RESULTS - Characteristics,Present characteristics of sources of evidence,[PAGE],Table 1 in Results section 3.2
+16,RESULTS - Critical appraisal,If done present results; if not done this item is N/A,[PAGE],N/A - justified in Methods
+17,RESULTS - Results of syntheses,For each research question present results with charted data,[PAGE],Results sections 3.3-3.7 organized by three RQs
+18,DISCUSSION - Summary of evidence,Summarize the main results and link to review objectives,[PAGE],Discussion section 4.1
+19,DISCUSSION - Limitations,Discuss limitations of the scoping review process,[PAGE],Discussion section 4.3 (4 limitations + strengths)
+20,CONCLUSIONS,Provide a general interpretation of results with respect to the research questions,[PAGE],Conclusions section
+21,FUNDING,Describe sources of funding for the scoping review,[PAGE],Funding statement
+22,CONFLICTS OF INTEREST,Declare any conflicts of interest,[PAGE],COI statement

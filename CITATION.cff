@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Digital Safety Interventions for Vulnerable Youth: Scoping Review Dataset (2018-2024)"
+abstract: "Complete dataset for a scoping review mapping technology-driven digital safety interventions for vulnerable youth. Includes search strategies, screening decisions, data extraction, and PRISMA-ScR flow data for 187 included studies from 4,217 screened records."
+authors:
+  - family-names: "Min"
+    given-names: "Seolhwa"
+    affiliation: "Nunkkot Youth Welfare Research Institute"
+    city: "Seoul"
+    country: "KR"
+keywords:
+  - digital safety
+  - vulnerable youth
+  - scoping review
+  - technology-based intervention
+  - crisis detection
+  - child protection
+  - PRISMA-ScR
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-02-01"
+repository-code: "https://github.com/[username]/digital-safety-youth-scoping-review"

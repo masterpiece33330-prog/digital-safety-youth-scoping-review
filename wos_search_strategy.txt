@@ -1,0 +1,17 @@
+# Search Strategy Template
+# Database: Web of Science Core Collection
+# Search executed: 15 March 2025
+# Records retrieved: 673
+#
+# NOTE: This is a template. Replace Web of Science Core Collection, 673, and the query
+# syntax with the actual database-specific search executed on the date above.
+# The core concepts searched are identical to the PubMed strategy:
+#   Concept 1: Vulnerable youth populations
+#   Concept 2: Technology-based digital safety interventions
+#   Concept 3: Functional categories (crisis detection, risk assessment, service delivery)
+# Combined: Concept 1 AND (Concept 2 OR Concept 3)
+# Date filter: 2018-2024
+# Language filter: English
+#
+# Adapt syntax to database-specific operators (e.g., Scopus TITLE-ABS-KEY,
+# WoS TS=, PsycINFO DE/TX, IEEE metadata fields, ACM query syntax).

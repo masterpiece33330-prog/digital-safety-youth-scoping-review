@@ -1,0 +1,26 @@
+# PubMed/MEDLINE Search Strategy
+# Database: PubMed (via pubmed.ncbi.nlm.nih.gov)
+# Search executed: 15 March 2025
+# Records retrieved: 1,204
+
+## Search Query
+
+#1  "vulnerable youth"[tiab] OR "at-risk youth"[tiab] OR "at risk youth"[tiab] OR "runaway youth"[tiab] OR "homeless youth"[tiab] OR "street youth"[tiab] OR "street children"[tiab] OR "foster youth"[tiab] OR "child exploitation"[tiab] OR "child trafficking"[tiab] OR "CSEC"[tiab] OR "commercially sexually exploited"[tiab] OR "unaccompanied minors"[tiab]
+
+#2  "Child, Abandoned"[MeSH] OR "Homeless Youth"[MeSH] OR "Child Abuse"[MeSH] OR "Human Trafficking"[MeSH] OR "Runaway Behavior"[MeSH] OR "Foster Home Care"[MeSH]
+
+#3  #1 OR #2
+
+#4  "digital safety"[tiab] OR "online safety"[tiab] OR "cyber safety"[tiab] OR "internet safety"[tiab] OR "digital risk"[tiab] OR "online risk"[tiab] OR "online protection"[tiab] OR "digital protection"[tiab] OR "child online protection"[tiab]
+
+#5  "technology-based intervention"[tiab] OR "digital intervention"[tiab] OR "mobile intervention"[tiab] OR "app-based"[tiab] OR "web-based intervention"[tiab] OR "AI-based"[tiab] OR "machine learning"[tiab] OR "artificial intelligence"[tiab] OR "automated detection"[tiab] OR "predictive analytics"[tiab] OR "natural language processing"[tiab] OR "deep learning"[tiab] OR "wearable"[tiab] OR "IoT"[tiab]
+
+#6  "crisis detection"[tiab] OR "risk assessment"[tiab] OR "early warning"[tiab] OR "threat detection"[tiab] OR "grooming detection"[tiab] OR "exploitation detection"[tiab] OR "safety monitoring"[tiab] OR "protective services"[tiab] OR "child welfare technology"[tiab] OR "safeguarding technology"[tiab]
+
+#7  #4 OR #5 OR #6
+#8  #3 AND #7
+#9  #8 AND ("2018/01/01"[PDAT] : "2024/12/31"[PDAT])
+#10 #9 NOT ("review"[pt] OR "meta-analysis"[pt] OR "editorial"[pt] OR "comment"[pt] OR "letter"[pt])
+
+## Filters: Date 2018-2024, English, Humans
+## Notes: Search strategy developed with librarian consultation
